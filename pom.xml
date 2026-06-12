@@ -4,4 +4,11 @@
   <artifactId>jpa_sesion04</artifactId>
   <version>0.0.1-SNAPSHOT</version>
   <!-- Proyecto jpa_sesion04 - Diego Castaneda - dcastadev -->
+  
+  <properties>
+    <!-- Diego Castaneda | dcastadev | Lenguaje de Programacion II -->
+    <maven.compiler.source>17</maven.compiler.source>
+    <maven.compiler.target>17</maven.compiler.target>
+</properties>
+
 </project>
